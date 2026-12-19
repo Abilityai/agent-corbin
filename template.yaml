@@ -62,9 +62,7 @@ commands:
     description: "Apollo.io prospect search and campaign management"
 
 # MCP servers with descriptions
-mcp_servers:
-  - name: google_workspace
-    description: "Gmail, Calendar, Drive, Docs, Sheets, Tasks integration"
+mcp_servers: []
 
 # Supported Google Workspace services
 platforms:
@@ -91,9 +89,7 @@ capabilities:
 
 # Credential schema - Trinity uses this to inject secrets
 credentials:
-  mcp_servers:
-    google_workspace:
-      env_vars: []
+  mcp_servers: {}
 
   env_file:
     - LINKEDIN_NETWORK_API_KEY
